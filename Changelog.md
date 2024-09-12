@@ -1,0 +1,1 @@
+**Notice:** A proper changelog will be published when the project is further in development! 🥰
