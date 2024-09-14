@@ -1,11 +1,12 @@
 # Table of Contents
-- [Getting Started 🛸](#getting-started-)
-- [Code Structure and Format 🍦](#code-structure-and-format-)
-- [Request Features and Report Bugs 🧸](#bug-reports-and-features-)
+1. [Getting Started 🛸](#getting-started-)
+2. [Code Structure and Format 🍦](#code-structure-and-format-)
+3. [Advice for Development 🥨](#advice-for-development-)
+4. [Request Features and Report Bugs 🧸](#bug-reports-and-features-)
 
 If you are not interested in writing code, please refer to **Request Features and Report Bugs**!
 
-## Getting Started 🛸
+# Getting Started 🛸
 The application is primarily broken into two primary parts. First, **Rust** is used as the back-end (think doing the decryption, modifying files, etc). Second, **Tauri** is used to bridge the front-end. You can find the back-end in `src-backend` and the front-end in `src`. Now, let's get started! 
 
 **Please note, that these instructions only apply if you want to contribute towards development.** Please head to the [Releases](https://github.com/kleineluka/burial/releases) section if you are simply planning to use the program.
@@ -16,7 +17,7 @@ The application is primarily broken into two primary parts. First, **Rust** is u
 4. Navigate to the back-end directory (ex. `cd src-backend`) and install all Rust crates with `cargo build`.
 5. Now, from the main directory (ex. `cd ..`) you can run `npm run tauri dev` to run Burial!
 
-## Code Structure and Format 🍦
+# Code Structure and Format 🍦
 Upon opening the front-end (`src`), you will see a few folders alongside `index.html` and `settings.html`. `assets` contains code shared throughout the whole project and in the two html files in the main page, `data` contains json structures that are read from the front-end from certain features (ex. templates, sifting), and `sub` contains all of the sub-menus provided in the program (ex. Resources, Reversing, and so on). The structure of each sub-menu is similar to the main `src` structure without the `data` and `sub` directories. If you want to, for example, edit the "Encryption" page - you would do the following:
 1. Find the HTML page in `src/sub/resources/encryption.html`.
 2. Find the Javascript and CSS in `src/sub/resources/assets/js/encryption.js` and `src/sub/resources/assets/css/encryption.css`.
@@ -27,5 +28,9 @@ Upon opening the back-end (`src-backend`), you will want to then navigate to `sr
 
 Please note that all Rust is typically in **snake case** and all Javascript is in **camel case**. Tauri automatically translates between the two. Please make sure that your code is **commented** as well to make it easier for future contributors!
 
-## Bug Reports and Features 🧸
+# Advice for Development 🥨
+- Control + Shift + I will open developer tools. 
+- In your console, you can type `__TAURI_INVOKE__("navigate", { page: "yourpage.html" });` to go to `yourpage.html` via my navigate Tauri command (which you can see in`utils/commands.rs`). If you want to paste this, you need to type `allow pasting` first.
+
+# Bug Reports and Features 🧸
 Please just head over to the Github's [Issues Page](https://github.com/kleineluka/burial/issues) and use one of the templates! I'm excited to hear your feedback!
