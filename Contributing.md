@@ -13,9 +13,13 @@ The application is primarily broken into two primary parts. First, **Rust** is u
 
 1. Make sure you have [Rust](https://www.rust-lang.org/tools/install) and [NodeJS](https://nodejs.org/en/download/package-manager) installed on your system.
 2. Clone the Github repository with `git clone https://github.com/kleineluka/burial` in your terminal.
-3. Navigate to the cloned repistory (ex. `cd burial`) and install all Node packages with `npm install`.
-4. Navigate to the back-end directory (ex. `cd src-backend`) and install all Rust crates with `cargo build`.
-5. Now, from the main directory (ex. `cd ..`) you can run `npm run tauri dev` to run Burial!
+3. You now have two options. To **easily** set everything up, please run `npm run dev`. 
+4. You can now run `npm run test` to launch Burial.
+
+Optionally, to now manually set up the development environment, please:
+1. Navigate to the cloned repistory (ex. `cd burial`) and install all Node packages with `npm install`.
+2. Navigate to the back-end directory (ex. `cd src-backend`) and install all Rust crates with `cargo build`.
+3. Now, from the main directory (ex. `cd ..`) you can run `npm run tauri dev` to run Burial!
 
 # Code Structure and Format 🍦
 Upon opening the front-end (`src`), you will see a few folders alongside `index.html` and `settings.html`. `assets` contains code shared throughout the whole project and in the two html files in the main page, `data` contains json structures that are read from the front-end from certain features (ex. templates, sifting), and `sub` contains all of the sub-menus provided in the program (ex. Resources, Reversing, and so on). The structure of each sub-menu is similar to the main `src` structure without the `data` and `sub` directories. If you want to, for example, edit the "Encryption" page - you would do the following:
@@ -30,7 +34,9 @@ Please note that all Rust is typically in **snake case** and all Javascript is i
 
 # Advice for Development 🥨
 - Control + Shift + I will open developer tools. 
-- In your console, you can type `__TAURI_INVOKE__("navigate", { page: "yourpage.html" });` to go to `yourpage.html` via my navigate Tauri command (which you can see in`utils/commands.rs`). If you want to paste this, you need to type `allow pasting` first.
+- If you want to paste in the developer console, you need to type `allow pasting` first.
+- In your console, you can type `__TAURI_INVOKE__("navigate", { page: "yourpage.html" });` to go to `yourpage.html` via my navigate Tauri command (which you can see in`utils/commands.rs`). 
+- You can build artifacts with `npm run build`. 
 
 # Bug Reports and Features 🧸
 Please just head over to the Github's [Issues Page](https://github.com/kleineluka/burial/issues) and use one of the templates! I'm excited to hear your feedback!
