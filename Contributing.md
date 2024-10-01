@@ -2,6 +2,7 @@
 1. [Getting Started 🛸](#getting-started-)
 2. [Code Structure and Format 🍦](#code-structure-and-format-)
 3. [Advice for Development 🥨](#advice-for-development-)
+4. [Design Insights 💅](#design-insights-)
 4. [Request Features and Report Bugs 🧸](#bug-reports-and-features-)
 
 If you are not interested in writing code, please refer to **Request Features and Report Bugs**!
@@ -37,6 +38,11 @@ Please note that all Rust is typically in **snake case** and all Javascript is i
 - If you want to paste in the developer console, you need to type `allow pasting` first.
 - In your console, you can type `__TAURI_INVOKE__("navigate", { page: "yourpage.html" });` to go to `yourpage.html` via my navigate Tauri command (which you can see in`utils/commands.rs`). 
 - You can build artifacts with `npm run build`. 
+
+# Design Insights 💅
+**A Question**: Why are we blocking async functions via tokio instead of converting the main?
+<br>
+**And, An Answer**: This is that ~~may~~ will change as the complexity of Burial increases. By taking ownership of a tokio main thread from Tauri there is more complexity to handle, but better trade-offs like faster loading. However, with a more "naïve" blocking approach, our Javascript can **always** assume that localstorage is up-to-date and thus always have our links, updates, etc. ready! This means we don't need to register a listener on every page to elegantly fade in the Github icon in the bottom left, for example. Due to the "minimal" benefits (a second or two of loading at start-up), this is something that I'll work towards achieving after core functionality is done.
 
 # Bug Reports and Features 🧸
 Please just head over to the Github's [Issues Page](https://github.com/kleineluka/burial/issues) and use one of the templates! I'm excited to hear your feedback!
