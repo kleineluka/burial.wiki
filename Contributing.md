@@ -5,7 +5,7 @@
 4. [Design Insights 💅](#design-insights-)
 4. [Request Features and Report Bugs 🧸](#bug-reports-and-features-)
 
-If you are not interested in writing code, please refer to **Request Features and Report Bugs**!
+If you are not interested in writing code, please refer to **Request Features and Report Bugs**! If you are interested in **contributing art** or **testing the program** please also reach out to me directly!
 
 # Getting Started 🛸
 The application is primarily broken into two primary parts. First, **Rust** is used as the back-end (think doing the decryption, modifying files, etc). Second, **Tauri** is used to bridge the front-end. You can find the back-end in `src-backend` and the front-end in `src`. Now, let's get started! 
