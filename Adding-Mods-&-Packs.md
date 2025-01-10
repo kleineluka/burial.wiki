@@ -6,3 +6,5 @@
 
 ### I want to submit a modpack!
 **How to:** Please fork this repo with an updated [modpacks.json](https://github.com/kleineluka/burial/blob/main/api/modpacks.json)! If you are struggling to understand the format, please reach out, but it should be self-explanatory from the JSON (and of course, Burial has to already have the mods indexed to support them).
+
+**If you are a mod or tool creator** and want to directly work with me and/or Burial, please reach out to me on Discord @ `kleineluka`!
