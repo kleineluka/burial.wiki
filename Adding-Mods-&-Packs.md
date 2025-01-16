@@ -7,7 +7,7 @@
 ### I want to submit a modpack!
 **How to:** Please fork this repo with an updated [modpacks.json](https://github.com/kleineluka/burial/blob/main/api/modpacks.json)! If you are struggling to understand the format, please reach out, but it should be self-explanatory from the JSON (and of course, Burial has to already have the mods indexed to support them).
 
-### I want to display an upcoming mod!
+### I want to showcase an upcoming mod!
 **How to:** Please reach out to [Peachy](https://codeberg.org/peachy/), who manages the [Visions database](https://peachy.codeberg.page/visions/). All upcoming mods are sourced from here!
 
 **If you are a mod or tool creator** and want to directly work with me and/or Burial, please reach out to me on Discord @ `kleineluka`!
