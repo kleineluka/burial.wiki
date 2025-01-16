@@ -46,6 +46,7 @@ Please note that all Rust is typically in **snake case** and all Javascript is i
 **And, An Answer**: This is that ~~may~~ will change as the complexity of Burial increases. By taking ownership of a tokio main thread from Tauri there is more complexity to handle, but better trade-offs like faster loading. However, with a more "naïve" blocking approach, our Javascript can **always** assume that localstorage is up-to-date and thus always have our links, updates, etc. ready! This means we don't need to register a listener on every page to elegantly fade in the Github icon in the bottom left, for example. Due to the "minimal" benefits (a second or two of loading at start-up), this is something that I'll work towards achieving after core functionality is done.
 
 **A Question**: What goes in Rust and what goes in JS?
+<br>
 **And, An Answer**: Anything involving manipulating the UI or parsing data for it go in JS. Anything involving I/O or heavy calculation (ex. hashing) goes in Rust.
 
 # Bug Reports and Features 🧸
